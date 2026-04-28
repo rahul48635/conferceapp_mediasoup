@@ -1,0 +1,11 @@
+{
+  "extends": "@repo/typescript-config/base.json",
+  "compilerOptions": {
+    "outDir": "dist",
+    "strictNullChecks": true,
+    "moduleResolution": "bundler",
+    "module": "es6"
+  },
+  "include": ["**/*.ts", "**/*.tsx", "generated"],
+  "exclude": ["node_modules", "dist"]
+}
